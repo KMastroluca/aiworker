@@ -1,0 +1,11 @@
+{
+    "name":"aiworker",
+    "version":"0.0.1",
+    "type":"module",
+    "main":"worker.js",
+    "scripts":{
+        "build":"",
+        "start":"",
+        "test":"jest"
+    }
+}
